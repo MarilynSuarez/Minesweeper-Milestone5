@@ -1,0 +1,34 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace MinesweeperGUI
+{
+    public partial class FrmWinner : Form
+    {
+        public string PlayerName { get; private set; }
+        public int PlayerScore { get; private set; }
+        public int PlayerGameTime { get; private set; }
+
+        public FrmWinner(int score, int gameTime)
+        {
+            InitializeComponent();
+
+            PlayerScore = score;
+            PlayerGameTime = gameTime;
+            lblScore.Text = $"Score: {score}";
+        }
+
+        private void btnOK_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtPlayerName.Text))
+            {
+                MessageBox.Show("Please enter your name.");
+                return;
+            }
+
+            PlayerName = txtPlayerName.Text.Trim();
+            DialogResult = DialogResult.OK;
+            Close();
+        }
+    }
+}

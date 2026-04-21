@@ -1,0 +1,94 @@
+﻿namespace MinesweeperGUI
+{
+    partial class FrmWinner
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            lblMessage = new Label();
+            txtPlayerName = new TextBox();
+            lblScore = new Label();
+            btnOK = new Button();
+            SuspendLayout();
+            // 
+            // lblMessage
+            // 
+            lblMessage.AutoSize = true;
+            lblMessage.Location = new Point(12, 9);
+            lblMessage.Name = "lblMessage";
+            lblMessage.Size = new Size(287, 20);
+            lblMessage.TabIndex = 0;
+            lblMessage.Text = "Congratulations you win. Enter your name.";
+            // 
+            // txtPlayerName
+            // 
+            txtPlayerName.Location = new Point(12, 42);
+            txtPlayerName.Name = "txtPlayerName";
+            txtPlayerName.Size = new Size(262, 27);
+            txtPlayerName.TabIndex = 1;
+            // 
+            // lblScore
+            // 
+            lblScore.AutoSize = true;
+            lblScore.Location = new Point(12, 104);
+            lblScore.Name = "lblScore";
+            lblScore.Size = new Size(49, 20);
+            lblScore.TabIndex = 2;
+            lblScore.Text = "Score:";
+            // 
+            // btnOK
+            // 
+            btnOK.Location = new Point(151, 130);
+            btnOK.Name = "btnOK";
+            btnOK.Size = new Size(75, 26);
+            btnOK.TabIndex = 3;
+            btnOK.Text = "OK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
+            // 
+            // FrmWinner
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(375, 159);
+            Controls.Add(btnOK);
+            Controls.Add(lblScore);
+            Controls.Add(txtPlayerName);
+            Controls.Add(lblMessage);
+            Name = "FrmWinner";
+            Text = "Start a game";
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label lblMessage;
+        private TextBox txtPlayerName;
+        private Label lblScore;
+        private Button btnOK;
+    }
+}

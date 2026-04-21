@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeperclasslibrary\\businesslogiclayer\\boardlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|solutionrelative:minesweeperclasslibrary\\businesslogiclayer\\boardlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDEC0EB3-0078-D6AF-C129-1ECD87BB2E99}|MinesweeperConsoleApp\\MinesweeperConsoleApp.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeperconsoleapp\\helpers\\boardprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDEC0EB3-0078-D6AF-C129-1ECD87BB2E99}|MinesweeperConsoleApp\\MinesweeperConsoleApp.csproj|solutionrelative:minesweeperconsoleapp\\helpers\\boardprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeperclasslibrary\\models\\cellmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|solutionrelative:minesweeperclasslibrary\\models\\cellmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeperclasslibrary\\models\\boardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|solutionrelative:minesweeperclasslibrary\\models\\boardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDEC0EB3-0078-D6AF-C129-1ECD87BB2E99}|MinesweeperConsoleApp\\MinesweeperConsoleApp.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeperconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDEC0EB3-0078-D6AF-C129-1ECD87BB2E99}|MinesweeperConsoleApp\\MinesweeperConsoleApp.csproj|solutionrelative:minesweeperconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeperclasslibrary\\models\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|solutionrelative:minesweeperclasslibrary\\models\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB4AB0F1-24A6-AB8D-7191-E32597BE5FD4}|Minesweeper.Tests\\Minesweeper.Tests.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeper.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB4AB0F1-24A6-AB8D-7191-E32597BE5FD4}|Minesweeper.Tests\\Minesweeper.Tests.csproj|solutionrelative:minesweeper.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB4AB0F1-24A6-AB8D-7191-E32597BE5FD4}|Minesweeper.Tests\\Minesweeper.Tests.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeper.tests\\minesweeper.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BB4AB0F1-24A6-AB8D-7191-E32597BE5FD4}|Minesweeper.Tests\\Minesweeper.Tests.csproj|solutionrelative:minesweeper.tests\\minesweeper.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|c:\\users\\2003m\\source\\repos\\minesweepersolution\\minesweeperclasslibrary\\minesweeperclasslibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F112B5EE-E7EE-737F-9628-B1AAD931725E}|MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj|solutionrelative:minesweeperclasslibrary\\minesweeperclasslibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BoardLogic.cs",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\BusinessLogicLayer\\BoardLogic.cs",
+              "RelativeDocumentMoniker": "MinesweeperClassLibrary\\BusinessLogicLayer\\BoardLogic.cs",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\BusinessLogicLayer\\BoardLogic.cs",
+              "RelativeToolTip": "MinesweeperClassLibrary\\BusinessLogicLayer\\BoardLogic.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwFAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:28:46.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BoardModel.cs",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\Models\\BoardModel.cs",
+              "RelativeDocumentMoniker": "MinesweeperClassLibrary\\Models\\BoardModel.cs",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\Models\\BoardModel.cs",
+              "RelativeToolTip": "MinesweeperClassLibrary\\Models\\BoardModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:18:46.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CellModel.cs",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\Models\\CellModel.cs",
+              "RelativeDocumentMoniker": "MinesweeperClassLibrary\\Models\\CellModel.cs",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\Models\\CellModel.cs",
+              "RelativeToolTip": "MinesweeperClassLibrary\\Models\\CellModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T01:42:52.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\Minesweeper.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Minesweeper.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\Minesweeper.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Minesweeper.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T23:49:29.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BoardPrinter.cs",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperConsoleApp\\Helpers\\BoardPrinter.cs",
+              "RelativeDocumentMoniker": "MinesweeperConsoleApp\\Helpers\\BoardPrinter.cs",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperConsoleApp\\Helpers\\BoardPrinter.cs",
+              "RelativeToolTip": "MinesweeperConsoleApp\\Helpers\\BoardPrinter.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAADwv2kAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T04:06:46.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "MinesweeperConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperConsoleApp\\Program.cs",
+              "RelativeToolTip": "MinesweeperConsoleApp\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwDsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T23:48:51.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\Models\\GameState.cs",
+              "RelativeDocumentMoniker": "MinesweeperClassLibrary\\Models\\GameState.cs",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\Models\\GameState.cs",
+              "RelativeToolTip": "MinesweeperClassLibrary\\Models\\GameState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T03:24:18.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MinesweeperClassLibrary.csproj",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj",
+              "RelativeDocumentMoniker": "MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj",
+              "RelativeToolTip": "MinesweeperClassLibrary\\MinesweeperClassLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T01:41:29.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Minesweeper.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\Minesweeper.Tests\\Minesweeper.Tests.csproj",
+              "RelativeDocumentMoniker": "Minesweeper.Tests\\Minesweeper.Tests.csproj",
+              "ToolTip": "C:\\Users\\2003m\\source\\repos\\MinesweeperSolution\\Minesweeper.Tests\\Minesweeper.Tests.csproj",
+              "RelativeToolTip": "Minesweeper.Tests\\Minesweeper.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T05:07:01.267Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+﻿using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Windows.Forms;
+using MinesweeperClassLibrary.Models;
+
+namespace MinesweeperGUI
+{
+    public partial class FrmHighScores : Form
+    {
+        private List<GameStat> highScores = new List<GameStat>();
+        private string filePath = Path.Combine(Application.StartupPath, "HighScores.txt");
+
+        public FrmHighScores()
+        {
+            InitializeComponent();
+            LoadScoresFromFile();
+            RefreshGrid();
+        }
+
+        public void AddScore(GameStat stat)
+        {
+            stat.Id = highScores.Count + 1;
+            highScores.Add(stat);
+            RefreshGrid();
+        }
+        private void LoadScoresFromFile()
+        {
+            highScores.Clear();
+
+            if (File.Exists(filePath))
+            {
+                string[] lines = File.ReadAllLines(filePath);
+
+                foreach (string line in lines)
+                {
+                    string[] parts = line.Split(',');
+
+                    if (parts.Length >= 5)
+                    {
+                        GameStat stat = new GameStat
+                        {
+                            Id = int.Parse(parts[0]),
+                            Name = parts[1],
+                            Score = int.Parse(parts[2]),
+                            GameTime = int.Parse(parts[3]),
+                            Date = DateTime.Parse(parts[4])
+                        };
+
+                        highScores.Add(stat);
+                    }
+                }
+            }
+        }
+
+        private void RefreshGrid()
+        {
+            dgvHighScores.DataSource = null;
+            dgvHighScores.DataSource = highScores.Select(s => new
+            {
+                s.Id,
+                s.Name,
+                s.Score,
+                Date = s.Date.ToString("g")
+            }).ToList();
+        }
+
+        private void saveToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            using (StreamWriter writer = new StreamWriter(filePath, false))
+            {
+                foreach (GameStat stat in highScores)
+                {
+                    writer.WriteLine($"{stat.Id},{stat.Name},{stat.Score},{stat.GameTime},{stat.Date}");
+                }
+            }
+
+            MessageBox.Show("Scores saved successfully.");
+        }
+
+        private void loadToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            LoadScoresFromFile();
+            RefreshGrid();
+            MessageBox.Show("Scores loaded successfully.");
+        }
+
+        private void exitToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Close();
+        }
+
+        private void byNameToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            highScores = highScores.OrderBy(s => s.Name).ToList();
+            RefreshGrid();
+        }
+
+        private void byScoreToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            highScores = highScores.OrderByDescending(s => s.Score).ToList();
+            RefreshGrid();
+        }
+
+        private void byDateToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            highScores = highScores.OrderByDescending(s => s.Date).ToList();
+            RefreshGrid();
+        }
+
+        private void btnOK_Click(object sender, EventArgs e)
+        {
+            Close();
+        }
+    }
+}
